@@ -1,0 +1,35 @@
+[project]
+name = "cheme-rd-index"
+version = "0.1.0"
+description = "Automated portfolio tracker, SQLite project registry, repo-hygiene auditor, and progress dashboard generator for the independent Chemical Engineering R&D Ecosystem."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Anbuselvan", email = "25ch004-Anbu@users.noreply.github.com" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+cheme-rd = "cheme_rd.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cheme_rd"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

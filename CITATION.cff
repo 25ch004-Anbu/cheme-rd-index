@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "cheme-rd-index: Chemical Engineering R&D Portfolio & Automation Hub"
+message: "If you reference this Chemical Engineering R&D roadmap or tracking tooling, please cite it using the metadata below."
+type: software
+authors:
+  - alias: "25ch004-Anbu"
+    name: "Anbuselvan"
+version: "0.1.0"
+date-released: "2026-12-29"
+license: MIT
+keywords:
+  - chemical-engineering
+  - research-roadmap
+  - reproducibility
+  - portfolio-management
